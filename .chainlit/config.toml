@@ -5,6 +5,9 @@ session_timeout = 3600
 cache = false
 allow_origins = ["*"]
 
+# ✅ Add this line to fix the permission denied issue
+project_directory = "/tmp/chainlit"
+
 [features]
 prompt_playground = true
 unsafe_allow_html = false

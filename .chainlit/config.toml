@@ -5,8 +5,9 @@ session_timeout = 3600
 cache = false
 allow_origins = ["*"]
 
-# ✅ Add this line to fix the permission denied issue
+# ✅ Redirect Chainlit storage to a writable location
 project_directory = "/tmp/chainlit"
+files_directory = "/tmp/chainlit/files"
 
 [features]
 prompt_playground = true
